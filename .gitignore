@@ -1,0 +1,105 @@
+# Terraform directories
+.terraform/
+
+# Lock file
+.terraform.lock.hcl
+
+# State files (sensitive)
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+
+# Variable files (local/sensitive)
+*.tfvars
+*.tfvars.json
+dev.tfvars.txt
+
+# Plan files (binary, env-specific)
+*.tfplan
+
+# Backup files
+*.backup
+
+# Ignore common data files
+*.csv
+
+# Additional Terraform patterns
+.terraformrc
+terraform.rc
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Keys and certificates
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# AWS credentials
+.aws/
+aws-credentials
+
+# Node modules (if any)
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
